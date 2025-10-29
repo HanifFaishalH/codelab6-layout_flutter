@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/codelab6_layout_flutter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/codelab6_layout_flutter/basic_layout_flutter" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/flutter_plugin_pubdev" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/hello_world" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/jawaramobile_1" vcs="Git" />
+  </component>
+</project>
